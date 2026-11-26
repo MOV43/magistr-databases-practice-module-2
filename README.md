@@ -8,7 +8,7 @@
 2) Склонируйте получившийся репозиторий в любую подходящую директорию на вашем компьютере.
 3) Создайте виртуальное окружение Python `python -m venv .venv`
 4) Активируйте виртуальное окружение `source ./.venv/bin/activate` для Linux, `.venv\Scripts\activate.bat`  для Windows
-5) Установите `pytest` и `pandas` - `pip install pytest pandas`
+5) Установите зависимости `pytest` и `pandas` из `requirements.txt` - `pip install -r requirements.txt`
 
 ## Запуск автотестов
 
